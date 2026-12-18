@@ -1,0 +1,795 @@
+{
+ "_note": "DONNÉES DE DÉMONSTRATION FICTIVES — les liens pointent vers des recherches Vinted génériques.",
+ "items": [
+  {
+   "id": "demo-001",
+   "title": "Nike Vomero 5 gris",
+   "price": 72,
+   "description": "Portées quelques fois, pointure 43",
+   "size": "43",
+   "condition": "Très bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomero%205%20gris&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb1x0/600/800",
+    "https://picsum.photos/seed/vsb1x1/600/800"
+   ],
+   "published_at": "2026-12-17T17:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur1",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-002",
+   "title": "Nike Vomero 5 gris",
+   "price": 68,
+   "description": "Portées quelques fois, pointure 43",
+   "size": "43",
+   "condition": "Très bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomero%205%20gris&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb2x0/600/800",
+    "https://picsum.photos/seed/vsb2x1/600/800"
+   ],
+   "published_at": "2026-12-17T17:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur2",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-003",
+   "title": "Nike Vomero 5 gris",
+   "price": 80,
+   "description": "Portées quelques fois, pointure 43",
+   "size": "43",
+   "condition": "Très bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomero%205%20gris&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb3x0/600/800",
+    "https://picsum.photos/seed/vsb3x1/600/800"
+   ],
+   "published_at": "2026-12-17T17:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur3",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-004",
+   "title": "Nike Vomero 5 gris",
+   "price": 75,
+   "description": "Portées quelques fois, pointure 43",
+   "size": "43",
+   "condition": "Bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomero%205%20gris&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb4x0/600/800",
+    "https://picsum.photos/seed/vsb4x1/600/800"
+   ],
+   "published_at": "2026-12-17T17:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur4",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-005",
+   "title": "Nike Vomero 5 gris",
+   "price": 65,
+   "description": "Portées quelques fois, pointure 43",
+   "size": "43",
+   "condition": "Très bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomero%205%20gris&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb5x0/600/800",
+    "https://picsum.photos/seed/vsb5x1/600/800"
+   ],
+   "published_at": "2026-12-17T17:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur5",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-006",
+   "title": "Nike Vomero 5 gris",
+   "price": 70,
+   "description": "Portées quelques fois, pointure 43",
+   "size": "43",
+   "condition": "Très bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomero%205%20gris&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb6x0/600/800",
+    "https://picsum.photos/seed/vsb6x1/600/800"
+   ],
+   "published_at": "2026-12-17T17:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur6",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-007",
+   "title": "Nike Vomeor 5 Silver pointure 42",
+   "price": 35,
+   "description": "Très bon état, avec boîte d'origine, portées 3 fois",
+   "size": "42",
+   "condition": "Très bon état",
+   "color": "argent",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Vomeor%205%20Silver%20pointure%2042&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb7x0/600/800",
+    "https://picsum.photos/seed/vsb7x1/600/800",
+    "https://picsum.photos/seed/vsb7x2/600/800",
+    "https://picsum.photos/seed/vsb7x3/600/800",
+    "https://picsum.photos/seed/vsb7x4/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur7",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-008",
+   "title": "Nike Pegasus 40 noir",
+   "price": 45,
+   "description": "Bon état général",
+   "size": "44",
+   "condition": "Bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Pegasus%2040%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb8x0/600/800",
+    "https://picsum.photos/seed/vsb8x1/600/800"
+   ],
+   "published_at": "2026-12-17T07:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur8",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-009",
+   "title": "Nike Pegasus 40 noir",
+   "price": 50,
+   "description": "Bon état général",
+   "size": "44",
+   "condition": "Bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Pegasus%2040%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb9x0/600/800",
+    "https://picsum.photos/seed/vsb9x1/600/800"
+   ],
+   "published_at": "2026-12-17T07:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur9",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-010",
+   "title": "Nike Pegasus 40 noir",
+   "price": 40,
+   "description": "Bon état général",
+   "size": "44",
+   "condition": "Bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Pegasus%2040%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb10x0/600/800",
+    "https://picsum.photos/seed/vsb10x1/600/800"
+   ],
+   "published_at": "2026-12-17T07:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur10",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-011",
+   "title": "Nike Pegasus 40 noir",
+   "price": 48,
+   "description": "Bon état général",
+   "size": "44",
+   "condition": "Bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Pegasus%2040%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb11x0/600/800",
+    "https://picsum.photos/seed/vsb11x1/600/800"
+   ],
+   "published_at": "2026-12-17T07:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur11",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-012",
+   "title": "Nike pegasus 40 noir et blanc 44",
+   "price": 22,
+   "description": "Peu portées, semelle propre, sans boite",
+   "size": "44",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20pegasus%2040%20noir%20et%20blanc%2044&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb12x0/600/800",
+    "https://picsum.photos/seed/vsb12x1/600/800",
+    "https://picsum.photos/seed/vsb12x2/600/800",
+    "https://picsum.photos/seed/vsb12x3/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur12",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-013",
+   "title": "Nike Alphafly Next% 2",
+   "price": 25,
+   "description": "photo internet, paiement hors vinted possible",
+   "size": "42",
+   "condition": "Neuf sans étiquette",
+   "color": "",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Alphafly%20Next%25%202&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb13x0/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "newacc",
+    "reviews_count": 0
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-014",
+   "title": "chaussures nike running vintage 2000s",
+   "price": 30,
+   "description": "Nike running rétro, pointure 41, quelques traces",
+   "size": "41",
+   "condition": "Bon état",
+   "color": "blanc",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=chaussures%20nike%20running%20vintage%202000s&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb14x0/600/800",
+    "https://picsum.photos/seed/vsb14x1/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur14",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-015",
+   "title": "Ensemble Nike Tech Fleece noir",
+   "price": 90,
+   "description": "Veste L et pantalon L",
+   "size": "L",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Nike%20Tech%20Fleece%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb15x0/600/800",
+    "https://picsum.photos/seed/vsb15x1/600/800"
+   ],
+   "published_at": "2026-12-16T21:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur15",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-016",
+   "title": "Ensemble Nike Tech Fleece noir",
+   "price": 100,
+   "description": "Veste L et pantalon L",
+   "size": "L",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Nike%20Tech%20Fleece%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb16x0/600/800",
+    "https://picsum.photos/seed/vsb16x1/600/800"
+   ],
+   "published_at": "2026-12-16T21:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur16",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-017",
+   "title": "Ensemble Nike Tech Fleece noir",
+   "price": 85,
+   "description": "Veste L et pantalon L",
+   "size": "L",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Nike%20Tech%20Fleece%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb17x0/600/800",
+    "https://picsum.photos/seed/vsb17x1/600/800"
+   ],
+   "published_at": "2026-12-16T21:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur17",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-018",
+   "title": "Ensemble Nike Tech Fleece noir",
+   "price": 95,
+   "description": "Veste L et pantalon L",
+   "size": "L",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Nike%20Tech%20Fleece%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb18x0/600/800",
+    "https://picsum.photos/seed/vsb18x1/600/800"
+   ],
+   "published_at": "2026-12-16T21:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur18",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-019",
+   "title": "Ensemble nike tek flece gris chiné veste M pantalon M",
+   "price": 45,
+   "description": "Survêtement complet porté 3 fois, aucun défaut",
+   "size": "M",
+   "condition": "Très bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20nike%20tek%20flece%20gris%20chin%C3%A9%20veste%20M%20pantalon%20M&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb19x0/600/800",
+    "https://picsum.photos/seed/vsb19x1/600/800",
+    "https://picsum.photos/seed/vsb19x2/600/800",
+    "https://picsum.photos/seed/vsb19x3/600/800",
+    "https://picsum.photos/seed/vsb19x4/600/800",
+    "https://picsum.photos/seed/vsb19x5/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur19",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-020",
+   "title": "Veste Nike Tech Fleece noir taille L",
+   "price": 38,
+   "description": "Vendue seule, très bon état",
+   "size": "L",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Veste%20Nike%20Tech%20Fleece%20noir%20taille%20L&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb20x0/600/800",
+    "https://picsum.photos/seed/vsb20x1/600/800",
+    "https://picsum.photos/seed/vsb20x2/600/800",
+    "https://picsum.photos/seed/vsb20x3/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur20",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-021",
+   "title": "Jogging nike tech fleece bleu marine M",
+   "price": 30,
+   "description": "Petit bouloche sur la cuisse",
+   "size": "M",
+   "condition": "Bon état",
+   "color": "bleu marine",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Jogging%20nike%20tech%20fleece%20bleu%20marine%20M&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb21x0/600/800",
+    "https://picsum.photos/seed/vsb21x1/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur21",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-022",
+   "title": "Nike Tech Fleece hoodie ancienne collection 2016 kaki",
+   "price": 42,
+   "description": "Vintage old season, rare",
+   "size": "M",
+   "condition": "Bon état",
+   "color": "kaki",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20Tech%20Fleece%20hoodie%20ancienne%20collection%202016%20kaki&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb22x0/600/800",
+    "https://picsum.photos/seed/vsb22x1/600/800",
+    "https://picsum.photos/seed/vsb22x2/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur22",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-023",
+   "title": "nike tech windrunner beige",
+   "price": 60,
+   "description": "Nouvelle collection 2024",
+   "size": "S",
+   "condition": "Neuf avec étiquette",
+   "color": "beige",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=nike%20tech%20windrunner%20beige&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb23x0/600/800",
+    "https://picsum.photos/seed/vsb23x1/600/800",
+    "https://picsum.photos/seed/vsb23x2/600/800",
+    "https://picsum.photos/seed/vsb23x3/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur23",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-024",
+   "title": "Lot 4 pièces Nike tech",
+   "price": 110,
+   "description": "2 vestes et 2 pantalons taille M",
+   "size": "M",
+   "condition": "Bon état",
+   "color": "",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Lot%204%20pi%C3%A8ces%20Nike%20tech&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb24x0/600/800",
+    "https://picsum.photos/seed/vsb24x1/600/800",
+    "https://picsum.photos/seed/vsb24x2/600/800",
+    "https://picsum.photos/seed/vsb24x3/600/800",
+    "https://picsum.photos/seed/vsb24x4/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur24",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-025",
+   "title": "Pull nike style tech fleece réplique",
+   "price": 15,
+   "description": "Copie 1:1 qualité AAA",
+   "size": "M",
+   "condition": "Neuf",
+   "color": "noir",
+   "brand": "",
+   "url": "https://www.vinted.fr/catalog?search_text=Pull%20nike%20style%20tech%20fleece%20r%C3%A9plique&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb25x0/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur25",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-026",
+   "title": "Ensemble Essentials Fear of God hoodie + jogging",
+   "price": 95,
+   "description": "Taille M",
+   "size": "M",
+   "condition": "Très bon état",
+   "color": "beige",
+   "brand": "Fear of God",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Essentials%20Fear%20of%20God%20hoodie%20%2B%20jogging&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb26x0/600/800",
+    "https://picsum.photos/seed/vsb26x1/600/800"
+   ],
+   "published_at": "2026-12-17T02:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur26",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-027",
+   "title": "Ensemble Essentials Fear of God hoodie + jogging",
+   "price": 110,
+   "description": "Taille M",
+   "size": "M",
+   "condition": "Très bon état",
+   "color": "beige",
+   "brand": "Fear of God",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Essentials%20Fear%20of%20God%20hoodie%20%2B%20jogging&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb27x0/600/800",
+    "https://picsum.photos/seed/vsb27x1/600/800"
+   ],
+   "published_at": "2026-12-17T02:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur27",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-028",
+   "title": "Ensemble Essentials Fear of God hoodie + jogging",
+   "price": 100,
+   "description": "Taille M",
+   "size": "M",
+   "condition": "Très bon état",
+   "color": "beige",
+   "brand": "Fear of God",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Essentials%20Fear%20of%20God%20hoodie%20%2B%20jogging&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb28x0/600/800",
+    "https://picsum.photos/seed/vsb28x1/600/800"
+   ],
+   "published_at": "2026-12-17T02:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur28",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-029",
+   "title": "Ensemble Essentials Fear of God hoodie + jogging",
+   "price": 105,
+   "description": "Taille M",
+   "size": "M",
+   "condition": "Très bon état",
+   "color": "beige",
+   "brand": "Fear of God",
+   "url": "https://www.vinted.fr/catalog?search_text=Ensemble%20Essentials%20Fear%20of%20God%20hoodie%20%2B%20jogging&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb29x0/600/800",
+    "https://picsum.photos/seed/vsb29x1/600/800"
+   ],
+   "published_at": "2026-12-17T02:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur29",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-030",
+   "title": "Esentials FOG hoodie + jogging taupe",
+   "price": 55,
+   "description": "Ensemble complet taille M, neuf avec étiquette",
+   "size": "M",
+   "condition": "Neuf avec étiquette",
+   "color": "beige",
+   "brand": "Fear of God Essentials",
+   "url": "https://www.vinted.fr/catalog?search_text=Esentials%20FOG%20hoodie%20%2B%20jogging%20taupe&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb30x0/600/800",
+    "https://picsum.photos/seed/vsb30x1/600/800",
+    "https://picsum.photos/seed/vsb30x2/600/800",
+    "https://picsum.photos/seed/vsb30x3/600/800",
+    "https://picsum.photos/seed/vsb30x4/600/800",
+    "https://picsum.photos/seed/vsb30x5/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur30",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-031",
+   "title": "Hoodie Essentials Fear of God noir",
+   "price": 45,
+   "description": "Taille L, très bon état",
+   "size": "L",
+   "condition": "Très bon état",
+   "color": "noir",
+   "brand": "Fear of God Essentials",
+   "url": "https://www.vinted.fr/catalog?search_text=Hoodie%20Essentials%20Fear%20of%20God%20noir&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb31x0/600/800",
+    "https://picsum.photos/seed/vsb31x1/600/800",
+    "https://picsum.photos/seed/vsb31x2/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur31",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-032",
+   "title": "Fear of god essentials t-shirt 1977",
+   "price": 18,
+   "description": "Taille S",
+   "size": "S",
+   "condition": "Bon état",
+   "color": "blanc",
+   "brand": "Fear of God Essentials",
+   "url": "https://www.vinted.fr/catalog?search_text=Fear%20of%20god%20essentials%20t-shirt%201977&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb32x0/600/800",
+    "https://picsum.photos/seed/vsb32x1/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur32",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-033",
+   "title": "Essentials sweatpants dark oatmeal",
+   "price": 35,
+   "description": "Taille M, petite tache sur le genou",
+   "size": "M",
+   "condition": "Bon état",
+   "color": "beige",
+   "brand": "",
+   "url": "https://www.vinted.fr/catalog?search_text=Essentials%20sweatpants%20dark%20oatmeal&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb33x0/600/800",
+    "https://picsum.photos/seed/vsb33x1/600/800",
+    "https://picsum.photos/seed/vsb33x2/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur33",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": "Chaussures"
+  },
+  {
+   "id": "demo-034",
+   "title": "Nike sportswear essentials hoodie",
+   "price": 20,
+   "description": "Hoodie Nike",
+   "size": "M",
+   "condition": "Bon état",
+   "color": "gris",
+   "brand": "Nike",
+   "url": "https://www.vinted.fr/catalog?search_text=Nike%20sportswear%20essentials%20hoodie&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb34x0/600/800",
+    "https://picsum.photos/seed/vsb34x1/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur34",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  },
+  {
+   "id": "demo-035",
+   "title": "Robe zara",
+   "price": 12,
+   "description": "jolie robe",
+   "size": "S",
+   "condition": "Bon état",
+   "color": "rouge",
+   "brand": "Zara",
+   "url": "https://www.vinted.fr/catalog?search_text=Robe%20zara&order=newest_first",
+   "photos": [
+    "https://picsum.photos/seed/vsb35x0/600/800",
+    "https://picsum.photos/seed/vsb35x1/600/800"
+   ],
+   "published_at": "2026-12-18T22:16:51.255176+00:00",
+   "seller": {
+    "login": "vendeur35",
+    "rating": 4.8,
+    "reviews_count": 25
+   },
+   "category": ""
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+services:
+  vinted-bot:
+    build: .
+    env_file: .env
+    environment:
+      DASHBOARD_HOST: 0.0.0.0
+      DATA_DIR: /app/data
+      DATABASE_URL: sqlite:////app/data/vinted_bot.db
+    volumes:
+      - ./data:/app/data   # base, sauvegardes, logs, dossier inbox/
+    # Exposé uniquement en local : ne pas publier sur Internet sans reverse-proxy HTTPS
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+
+  # Pour PostgreSQL : décommenter et définir DATABASE_URL=postgresql+psycopg://bot:motdepasse@db/vinted
+  # (ajouter psycopg[binary] à requirements.txt)
+  # db:
+  #   image: postgres:17
+  #   environment: { POSTGRES_USER: bot, POSTGRES_PASSWORD: change-moi, POSTGRES_DB: vinted }
+  #   volumes: [ "./data/pg:/var/lib/postgresql/data" ]
