@@ -13,4 +13,3 @@ data/processed/*
 !data/processed/.gitkeep
 data/logs/
 frontend/node_modules/
-frontend/dist/

@@ -11,7 +11,6 @@ function Need($cmd, $url) {
 
 Step "Verification des outils"
 Need "python" "https://www.python.org/downloads/ (coche 'Add python.exe to PATH')"
-Need "npm" "https://nodejs.org (version LTS)"
 & python --version
 if ($LASTEXITCODE -ne 0) { Fail "Python ne fonctionne pas. Installe-le depuis https://www.python.org/downloads/ (coche 'Add python.exe to PATH')." }
 
@@ -27,13 +26,19 @@ Step "Installation des dependances Python (1 a 3 minutes)"
 & $py -m pip install -r requirements.txt
 if ($LASTEXITCODE -ne 0) { Fail "Installation des dependances Python echouee (voir le message ci-dessus)." }
 
-Step "Construction du dashboard (1 a 2 minutes)"
-Push-Location frontend
-& npm install
-if ($LASTEXITCODE -ne 0) { Pop-Location; Fail "npm install a echoue." }
-& npm run build
-if ($LASTEXITCODE -ne 0) { Pop-Location; Fail "npm run build a echoue." }
-Pop-Location
+Step "Dashboard"
+if (Test-Path "frontend\dist\index.html") {
+    Write-Host "Dashboard deja construit (fourni dans le depot) : Node.js n'est pas necessaire."
+} elseif (Get-Command npm -ErrorAction SilentlyContinue) {
+    Push-Location frontend
+    & npm install
+    if ($LASTEXITCODE -ne 0) { Pop-Location; Fail "npm install a echoue." }
+    & npm run build
+    if ($LASTEXITCODE -ne 0) { Pop-Location; Fail "npm run build a echoue." }
+    Pop-Location
+} else {
+    Fail "Dashboard absent et Node.js introuvable. Fais 'git pull' puis relance ce script."
+}
 
 Step "Configuration (.env)"
 function New-Secret([int]$bytes) {
